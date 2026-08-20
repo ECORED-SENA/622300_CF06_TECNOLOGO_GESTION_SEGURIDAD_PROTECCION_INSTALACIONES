@@ -90,7 +90,7 @@
       p.mb-5 La supervisión constituye un proceso permanente que fortalece el control operativo, favorece el desarrollo del talento humano y contribuye a garantizar servicios de seguridad privada eficientes, seguros y alineados con los objetivos de la organización.
       figure(data-aos="zoom-in").mb-0
         .video
-          iframe(width="560" height="315" src="https://www.youtube.com/embed/2L91WMqw96A" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+          iframe(width="560" height="315" src="https://www.youtube.com/embed/fTdePceDi0w?si=LthvSfAjf8DbSJDi" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
         figcaption.fit___figcaption-video Video. La supervisión
       Separador
       #t_4_1.titulo-segundo.color-acento-contenido(data-aos="fade-right")
