@@ -226,7 +226,7 @@ export default {
       {
         icono: 'fas fa-file-pdf',
         titulo: 'Descargar PDF',
-        download: 'downloads/622300_CF06_DU.pdf',
+        download: 'downloads/622300_CF06_CFA.pdf',
       },
       {
         icono: 'fas fa-download',
